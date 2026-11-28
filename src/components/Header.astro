@@ -12,9 +12,26 @@ import { siteConfig } from '../data/site';
     <nav class="nav" aria-label="Main navigation">
       <a href="/privacy-policy" class="nav-link">Privacy</a>
       <a href="/support" class="nav-link">Support</a>
-      <a href={siteConfig.appStoreUrl} target="_blank" rel="noopener noreferrer" class="btn-primary nav-btn">
-        Download
-      </a>
+      <div class="nav-stores">
+        <a
+          href={siteConfig.appStoreUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary nav-btn"
+          aria-label="Download Stitch on the App Store"
+        >
+          App Store
+        </a>
+        <a
+          href={siteConfig.googlePlayUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-secondary nav-btn"
+          aria-label="Get Stitch on Google Play"
+        >
+          Google Play
+        </a>
+      </div>
     </nav>
   </div>
 </header>
@@ -78,9 +95,16 @@ import { siteConfig } from '../data/site';
     opacity: 1;
   }
 
+  .nav-stores {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
   .nav-btn {
     padding: 6px 14px;
     font-size: var(--font-size-14);
+    white-space: nowrap;
   }
 
   @media (max-width: 640px) {
@@ -89,6 +113,15 @@ import { siteConfig } from '../data/site';
     }
     .nav {
       gap: 0;
+    }
+  }
+
+  @media (max-width: 380px) {
+    .nav-stores {
+      gap: 6px;
+    }
+    .nav-btn {
+      padding: 6px 10px;
     }
   }
 </style>

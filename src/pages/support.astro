@@ -50,14 +50,24 @@ import { siteConfig } from '../data/site';
         <p class="box-text">
           Looking to redownload Stitch or check for updates?
         </p>
-        <a 
-          href={siteConfig.appStoreUrl} 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          class="btn-secondary"
-        >
-          View on the App Store &rarr;
-        </a>
+        <div class="store-links">
+          <a
+            href={siteConfig.appStoreUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary"
+          >
+            View on the App Store &rarr;
+          </a>
+          <a
+            href={siteConfig.googlePlayUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary"
+          >
+            View on Google Play &rarr;
+          </a>
+        </div>
       </div>
     </div>
   </article>
@@ -134,6 +144,12 @@ import { siteConfig } from '../data/site';
   }
 
   /* App Store Box */
+  .store-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
   .app-store-box {
     background-color: var(--surface-raised);
     border: 1px solid var(--border);
