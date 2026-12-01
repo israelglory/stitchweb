@@ -1,13 +1,13 @@
-# Stitch: Private Video Editor — Marketing Site
+# Stitch: AI Video Editor — Marketing Site
 
-This is the official, high-performance, dark-mode marketing website for **Stitch: Private Video Editor**, accessible at [https://stitch.gloryolaifa.xyz](https://stitch.gloryolaifa.xyz).
+This is the official, high-performance, dark-mode marketing website for **Stitch: AI Video Editor**, accessible at [https://stitch.gloryolaifa.xyz](https://stitch.gloryolaifa.xyz).
 
-Built strictly to match the privacy principles of the app itself:
-- **Zero Client JavaScript** (except native HTML `<details>/<summary>` for accordions).
+- **Minimal client JavaScript**: native HTML `<details>/<summary>` for accordions, plus the Google Analytics tag.
 - **Self-Hosted Inter Fonts** (no external Google Fonts requests).
-- **Zero Third-Party Tracking / Cookies / Analytics**.
+- **Google Analytics** (`G-SXV8SW0DG1`) in `src/layouts/Layout.astro`, disclosed in the privacy policy.
 - **Static HTML Output** compiled via Astro.
 - **Google AdMob `app-ads.txt` Verification** included at `/app-ads.txt`.
+- **Content** lives in `src/data/site.ts` (features, privacy points, FAQ, support) and `src/pages/privacy-policy.astro`. Keep the privacy policy in step with what the app collects.
 
 ---
 
